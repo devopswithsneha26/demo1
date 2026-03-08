@@ -1,3 +1,2 @@
 i am learning git & git-hub
 now i am practicing to push the file to my github
-now i am practicing to pull from github
